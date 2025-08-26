@@ -39,3 +39,5 @@ Fast Demo Rest Api
    ```bash
    pytest
    ```
+
+This line is for testing the PR workflow
